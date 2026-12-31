@@ -39,12 +39,12 @@
     "dist"
   ],
   "devDependencies": {
-    "@beyonk/eslint-config": "^10.1.1",
+    "@beyonk/eslint-config": "https://pkg.pr.new/@beyonk/eslint-config@f86cf01",
     "@sveltejs/adapter-auto": "^8.0.0",
     "@sveltejs/kit": "^3.0.0",
     "@sveltejs/package": "^3.0.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "pkg-pr-new": "^0.0.88",
     "svelte": "^5.57.1",
     "svelte2tsx": "^0.7.61",
